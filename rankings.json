@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "rankings": [
     {
       "rank": 1,
       "name": "Alexander Zverev",
-      "points": 9350
+      "points": 10350
     },
     {
       "rank": 2,
@@ -14,17 +14,17 @@
     {
       "rank": 3,
       "name": "Carlos Alcaraz",
-      "points": 6100
+      "points": 7600
     },
     {
       "rank": 4,
       "name": "Ben Shelton",
-      "points": 5170
+      "points": 5570
     },
     {
       "rank": 5,
       "name": "Daniil Medvedev",
-      "points": 3820
+      "points": 4220
     }
   ]
 }
